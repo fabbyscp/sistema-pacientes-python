@@ -70,6 +70,10 @@ Algumas ideias para futuras versões:
 
 ## 👩‍💻 Sobre mim
 
-Sou médica veterinária em transição de carreira para a área de Tecnologia, estudando Python com foco em Inteligência Artificial e LLMs.
+Sou médica veterinária em transição de carreira para a área de Tecnologia, estudando Python com foco em Desenvolvimento Python, Inteligência Artificial e LLMs.
 
-Este projeto faz parte da construção do meu portfólio de desenvolvimento.
+Estou construindo este portfólio para registrar minha evolução prática por meio de projetos desenvolvidos do zero.
+
+🔗 LinkedIn: https://www.linkedin.com/in/fabiana-poetsch/
+
+🔗 GitHub: https://github.com/fabbyscp
