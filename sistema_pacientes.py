@@ -89,20 +89,23 @@ while True:
                 break
         if not encontrou:
             print("Paciente não encontrado!")
+
     elif opcao == "4":
         nome = input("Nome do paciente: ")
         encontrou = False
         for paciente in pacientes:
             if paciente[1].lower() == nome.lower():
                 confirmar = input(f"Tem certeza que deseja excluir {paciente[1]}? (s/n): ")
-            if confirmar.lower() == "s":
-                pacientes.remove(paciente)
-                salvar()
-                print("Paciente removido com sucesso!")
-            else:
-                print("Operação cancelada.")
-            encontrou = True
-            break
+
+                if confirmar.lower() == "s":
+                    pacientes.remove(paciente)
+                    salvar()
+                    print("Paciente removido com sucesso!")
+                else:
+                    print("Operação cancelada.")
+
+                encontrou = True
+                break
         if not encontrou:
             print("Paciente não encontrado!")
     elif opcao == "5":
